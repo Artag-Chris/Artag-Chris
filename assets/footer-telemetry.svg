@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 76" width="100%" height="100%" role="img" aria-label="artagdev.com.co — Architectural Kinetic Lab">
+  <defs>
+    <style>
+      .mono { font-family: 'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+      .blink { animation: blink 2s step-end infinite; }
+      @keyframes blink { 50% { opacity: 0; } }
+      @media (prefers-reduced-motion: reduce) { .blink { animation: none !important; } }
+    </style>
+  </defs>
+  <rect width="1200" height="76" fill="#0B0C0E"/>
+  <rect x="0.5" y="0.5" width="1199" height="75" fill="#121418" stroke="#262A34" stroke-width="1"/>
+  <rect x="0.5" y="0.5" width="4" height="75" fill="#00E599"/>
+
+  <text x="28" y="33" fill="#F3F4F6" font-size="12" font-weight="600" letter-spacing="1.2" class="mono">ARTAGDEV.COM.CO // ARCHITECTURAL KINETIC LAB</text>
+  <text x="28" y="54" fill="#9CA3AF" font-size="11" class="mono">Designed &amp; engineered with verifiable metrics, honest trade-offs, and production discipline.</text>
+
+  <line x1="830" y1="0" x2="830" y2="76" stroke="#262A34" stroke-width="1"/>
+  <text x="856" y="34" fill="#00E599" font-size="11" font-weight="600" letter-spacing="1.2" class="mono">$ status --handshake=ready<tspan class="blink">_</tspan></text>
+  <text x="856" y="54" fill="#9CA3AF" font-size="10.5" class="mono">PEREIRA, CO · REMOTE WORLDWIDE</text>
+</svg>
