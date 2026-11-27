@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 250" width="100%" height="100%" role="img" aria-label="Production AI Inference and Event Pipeline Architecture">
+  <defs>
+    <pattern id="bp-grid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M 20 0 L 0 0 0 20" fill="none" stroke="#161920" stroke-width="1"/>
+    </pattern>
+    <style>
+      .mono { font-family: 'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+      .sans { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; }
+      .packet { stroke-dasharray: 5 9; animation: move 1.6s linear infinite; }
+      @keyframes move {
+        to { stroke-dashoffset: -28; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .packet { animation: none !important; }
+      }
+    </style>
+  </defs>
+
+  <rect width="1200" height="250" fill="#0B0C0E"/>
+  <rect width="1200" height="250" fill="url(#bp-grid)"/>
+  <rect x="0.5" y="0.5" width="1199" height="249" fill="none" stroke="#262A34" stroke-width="1"/>
+
+  <!-- Header Strip -->
+  <rect x="1" y="1" width="1198" height="34" fill="#121418"/>
+  <line x1="0" y1="35" x2="1200" y2="35" stroke="#262A34" stroke-width="1"/>
+  <text x="24" y="22" fill="#00E599" font-size="11" font-weight="600" letter-spacing="1.3" class="mono">BLUEPRINT // HEXAGONAL AI EXECUTION PIPELINE (PORTS &amp; ADAPTERS)</text>
+  <text x="915" y="22" fill="#9CA3AF" font-size="10.5" letter-spacing="1.1" class="mono">INVARIANT: ZERO DIRECT LLM-TO-DB ACCESS</text>
+
+  <!-- Connecting Signal Lines -->
+  <g stroke="#262A34" stroke-width="2" fill="none">
+    <line x1="234" y1="128" x2="262" y2="128"/>
+    <line x1="466" y1="128" x2="494" y2="128"/>
+    <line x1="698" y1="128" x2="726" y2="128"/>
+    <line x1="930" y1="128" x2="958" y2="128"/>
+  </g>
+  <g stroke="#00E599" stroke-width="2" fill="none" class="packet">
+    <line x1="234" y1="128" x2="262" y2="128"/>
+    <line x1="466" y1="128" x2="494" y2="128"/>
+    <line x1="698" y1="128" x2="726" y2="128"/>
+    <line x1="930" y1="128" x2="958" y2="128"/>
+  </g>
+
+  <!-- Stage 01 -->
+  <g transform="translate(26, 62)">
+    <rect width="208" height="132" fill="#121418" stroke="#262A34" stroke-width="1"/>
+    <rect width="208" height="3" fill="#4A5162"/>
+    <text x="14" y="24" fill="#9CA3AF" font-size="10" class="mono">STAGE 01 // INGRESS</text>
+    <text x="14" y="46" fill="#F3F4F6" font-size="13.5" font-weight="700" class="sans">Verified Edge &amp; Scrape</text>
+    <text x="14" y="70" fill="#9CA3AF" font-size="10.5" class="mono">· HMAC-SHA256 Webhooks</text>
+    <text x="14" y="88" fill="#9CA3AF" font-size="10.5" class="mono">· Rust Stateless Scraper</text>
+    <text x="14" y="106" fill="#9CA3AF" font-size="10.5" class="mono">· Idempotent Dedupe</text>
+  </g>
+
+  <!-- Stage 02 -->
+  <g transform="translate(262, 62)">
+    <rect width="204" height="132" fill="#121418" stroke="#262A34" stroke-width="1"/>
+    <rect width="204" height="3" fill="#F59E0B"/>
+    <text x="14" y="24" fill="#F59E0B" font-size="10" class="mono">STAGE 02 // QUEUE SPINE</text>
+    <text x="14" y="46" fill="#F3F4F6" font-size="13.5" font-weight="700" class="sans">Async Event Orchestration</text>
+    <text x="14" y="70" fill="#9CA3AF" font-size="10.5" class="mono">· Redis Streams (XADD)</text>
+    <text x="14" y="88" fill="#9CA3AF" font-size="10.5" class="mono">· BullMQ Workers &amp; Retries</text>
+    <text x="14" y="106" fill="#9CA3AF" font-size="10.5" class="mono">· Deterministic Prefilter</text>
+  </g>
+
+  <!-- Stage 03 -->
+  <g transform="translate(494, 62)">
+    <rect width="204" height="132" fill="#121418" stroke="#00E599" stroke-width="1"/>
+    <rect width="204" height="3" fill="#00E599"/>
+    <text x="14" y="24" fill="#00E599" font-size="10" class="mono">STAGE 03 // COST SHIELD</text>
+    <text x="14" y="46" fill="#F3F4F6" font-size="13.5" font-weight="700" class="sans">3-Tier Semantic Cache</text>
+    <text x="14" y="70" fill="#9CA3AF" font-size="10.5" class="mono">· L1 Provider Prompt Cache</text>
+    <text x="14" y="88" fill="#9CA3AF" font-size="10.5" class="mono">· L2 Redis Exact Lookup</text>
+    <text x="14" y="106" fill="#00E599" font-size="10.5" class="mono">· L3 pgvector &gt;= 0.92 (-30%)</text>
+  </g>
+
+  <!-- Stage 04 -->
+  <g transform="translate(726, 62)">
+    <rect width="204" height="132" fill="#121418" stroke="#262A34" stroke-width="1"/>
+    <rect width="204" height="3" fill="#00E599"/>
+    <text x="14" y="24" fill="#00E599" font-size="10" class="mono">STAGE 04 // GROUNDED RAG</text>
+    <text x="14" y="46" fill="#F3F4F6" font-size="13.5" font-weight="700" class="sans">Tenant-Isolated Tools</text>
+    <text x="14" y="70" fill="#9CA3AF" font-size="10.5" class="mono">· PostgreSQL 16 + HNSW</text>
+    <text x="14" y="88" fill="#9CA3AF" font-size="10.5" class="mono">· Row-Level Security (RLS)</text>
+    <text x="14" y="106" fill="#9CA3AF" font-size="10.5" class="mono">· Zod-Typed Tool Contracts</text>
+  </g>
+
+  <!-- Stage 05 -->
+  <g transform="translate(958, 62)">
+    <rect width="216" height="132" fill="#121418" stroke="#262A34" stroke-width="1"/>
+    <rect width="216" height="3" fill="#4A5162"/>
+    <text x="14" y="24" fill="#9CA3AF" font-size="10" class="mono">STAGE 05 // ROUTER &amp; HITL</text>
+    <text x="14" y="46" fill="#F3F4F6" font-size="13.5" font-weight="700" class="sans">Resilient Delivery</text>
+    <text x="14" y="70" fill="#9CA3AF" font-size="10.5" class="mono">· Multi-LLM Failover Router</text>
+    <text x="14" y="88" fill="#9CA3AF" font-size="10.5" class="mono">· Token Budgets &amp; Circuit Brk</text>
+    <text x="14" y="106" fill="#00E599" font-size="10.5" class="mono">· Human Escalation Handoff</text>
+  </g>
+
+  <!-- Bottom Caption -->
+  <text x="26" y="226" fill="#9CA3AF" font-size="10.5" class="mono">TELEMETRY // AES-256-GCM tenant secret encryption · Structured JSONB AST outputs · Zero vendor lock-in across Groq, Anthropic, OpenAI, Gemini &amp; DeepSeek</text>
+</svg>
