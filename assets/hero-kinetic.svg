@@ -91,14 +91,14 @@
 
   <!-- Sub-tags -->
   <g transform="translate(40, 262)" class="mono" font-size="11">
-    <rect x="0" y="0" width="154" height="26" fill="#121418" stroke="#262A34"/>
-    <text x="12" y="17" fill="#F3F4F6">FINOVA SAS · BUILDER</text>
+    <rect x="0" y="0" width="168" height="26" fill="#121418" stroke="#262A34"/>
+    <text x="12" y="17" fill="#00E599">LAB: ARTAGDEV.COM.CO</text>
 
-    <rect x="164" y="0" width="182" height="26" fill="#121418" stroke="#262A34"/>
-    <text x="176" y="17" fill="#00E599">LAB: ARTAGDEV.COM.CO</text>
+    <rect x="178" y="0" width="184" height="26" fill="#121418" stroke="#262A34"/>
+    <text x="190" y="17" fill="#F3F4F6">RAG · AGENTS · HARNESSES</text>
 
-    <rect x="356" y="0" width="246" height="26" fill="#121418" stroke="#262A34"/>
-    <text x="368" y="17" fill="#9CA3AF">TS · NESTJS · RUST · PGVECTOR</text>
+    <rect x="372" y="0" width="234" height="26" fill="#121418" stroke="#262A34"/>
+    <text x="384" y="17" fill="#9CA3AF">TS · NESTJS · RUST · PGVECTOR</text>
   </g>
 
   <!-- Right Column: Kinetic Orchestration Constellation -->
