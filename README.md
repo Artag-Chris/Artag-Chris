@@ -28,7 +28,7 @@
 
 ### `01 // ENGINEERING PROFILE`
 
-I am **Christian Henao (`Artag`)**, an **AI Engineer & Full-Stack Systems Architect** based in Pereira, Colombia. Currently building enterprise platforms, payment & regulatory gateways, and distributed services at **[Finova SAS](https://finova.com.co)** while architecting applied AI systems at **[artagdev.com.co](https://www.artagdev.com.co)**.
+I am **Christian Henao (`Artag`)**, an **AI Engineer & Full-Stack Systems Architect** based in Pereira, Colombia, designing and shipping applied AI systems, multi-channel agents, and distributed backends at **[artagdev.com.co](https://www.artagdev.com.co)**.
 
 My focus is turning LLMs from fragile demos into **auditable, cost-controlled production infrastructure**:
 
@@ -106,7 +106,7 @@ Four applied-AI systems sharing a unified hexagonal architecture, multi-provider
   </tr>
 </table>
 
-> **Enterprise & Distributed Systems (`Finova SAS` & `artag-services`):** Alongside my AI engineering lab, I have designed and shipped **13+ production microservices**, API gateways, real-time WebSocket notification engines, and financial/regulatory integrations (payment processors, DIAN, Deceval) across Node.js, NestJS, Java/Spring Boot, Docker, and Kubernetes. Explore deeper architectural write-ups at **[artagdev.com.co/labs](https://www.artagdev.com.co/labs)**.
+> **Enterprise & Distributed Systems Track Record (`artag-services`):** Backed by production experience designing and shipping **13+ microservices**, API gateways, real-time WebSocket notification engines, and financial/regulatory integrations (payment processors, DIAN, Deceval) across Node.js, NestJS, Java/Spring Boot, Docker, and Kubernetes. Explore deeper architectural write-ups at **[artagdev.com.co/labs](https://www.artagdev.com.co/labs)**.
 
 ---
 
